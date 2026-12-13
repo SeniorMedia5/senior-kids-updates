@@ -1,17 +1,17 @@
 {
   "product": "SeniorKids",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "date": "2026-12-13",
   "channel": "stable",
   "minSupported": "2.1.0",
   "notes": [
-    "إصلاح طباعة صفحة التقرير: كانت تخرج صفحة بيضاء فارغة، والآن تُطبع كاملة.",
-    "إصلاح تصدير PDF: العربية متصلة ومرتبة من اليمين لليسار، مع الرموز التعبيرية ونص قابل للبحث والنسخ.",
-    "تصدير الفواتير وكشوف الفصول بالطريقة الجديدة نفسها، وحفظ الملف في المكان الذي تختاره."
+    "إصلاح رسالة «لا توجد حزمة محمّلة ومتحقق منها»: بعد أي تعذّر في التثبيت (مثل إلغاء نافذة صلاحيات Windows) تبقى الحزمة جاهزة ويمكن إعادة المحاولة مباشرة بالزر نفسه دون إعادة التنزيل.",
+    "رسالة توضيحية قبل نافذة صلاحيات Windows، وإعادة التحقق من سلامة الحزمة الموقّعة قبل كل محاولة تثبيت، مع تنزيل حزمة جديدة تلقائيًا إذا كانت الحزمة تالفة.",
+    "تحسين رسائل الخطأ وعرض سبب فشل آخر محاولة داخل صفحة التحديثات."
   ],
-  "package": "senior-kids-2.1.1.zip",
-  "sha256": "ce2d8196c7c25884c8a02abe6139611037de3133cfcb13b986fd4c4e350f42c4",
-  "size": 16885205,
+  "package": "senior-kids-2.1.2.zip",
+  "sha256": "f67e5230578635cd28fdadc1b9c2fb8377ca0ffeadc37d88ccd0bffef4ed1b0b",
+  "size": 16886311,
   "files": {
     "dist/assets/arabic-DiXE5mJ3.js": "8b70450c42429b5217b938263dac777093f7b2fbdcbf78e8899982d569bb13a2",
     "dist/assets/barcode-mgD0O-pv.js": "d30f28ce63bb08d4846cf476577f44565abbde45a5cb9a509ecd851246ad56a8",
@@ -19,7 +19,7 @@
     "dist/assets/excel-DREyypUJ.js": "602ca1356346d2e60bb70270e876c49aae2c1c64c412db6a8b02876faa7446f2",
     "dist/assets/html2canvas.esm-BfxBtG_O.js": "b471b10e16146893cfa97e18fc83cacd3996b63ce527b10dad4b44d232c64884",
     "dist/assets/index-BanWWVB6.css": "47c056a448d103701b3e335ac8c7dc578d1924ca9e1451762429e8a4140d468b",
-    "dist/assets/index-Qna-jmCO.js": "eb731f9c1f8700716810cde6a23790c1443bd29e9db6aa7bba31e4fdf99bee4c",
+    "dist/assets/index-Bvz16BfK.js": "34669aa428f7c4e14df4ee288f2f5e103f811d830e4ec94a76339943852ac854",
     "dist/assets/index.es-CmahBNL1.js": "5cfb231f83fc409896255fd1fd8fd5648fd97272160641defedc6648f4f603dc",
     "dist/assets/pdf-CW5nONdi.js": "53650434e7c623691012cbc83c09f58cd81a5b115351366e5354a40ba390c3b1",
     "dist/assets/purify.es-BwoZCkIS.js": "0917726fedf3b7ad791784f09f89d85a858d76a6ada18d24aefaeb3c5b94311a",
@@ -30,17 +30,17 @@
     "dist/certificate1.png": "11e316417d9a6cad890a3aeff4fcb95d44213e3ae8acdc0370bc08e011f46465",
     "dist/id bak.png": "2bdb8294a211810b5e0253a15583a86d00dda566f404b9713b303fd671c51945",
     "dist/id.png": "053f2fd54193386cfd0124ea7264de7a7290945b2ad17d6e981e5a4df9cc2e3a",
-    "dist/index.html": "88b1a07c921d228b66cab3d56f53d36be66005423d0106fec91c66f9ae1f99d5",
+    "dist/index.html": "a0678bd00aa75038623e3c3207f64ed96bcf0d211bc4adc1c983965c2794e8eb",
     "dist/logo.png": "15a5f9b5b30ff50986f96f3016d55e8f5faa2b743d62799be662080370bfc0a6",
     "dist/senior-pro-logo.html": "33af07cbc9d7df16848549321f9069f4c0299d43107d5d374ec9f4cc164002df",
     "dist/senior-pro.png": "8e4709eee2953765762e21248c721fcf0941e64539c6e799089c0d5762ef8117",
     "electron/license-public.pem": "1060e76154091f38ff5ac987e8bf81abfe8389c0a974030c28e9cb02c01225b6",
-    "electron/main.cjs": "011be47ffe3feddfe327c4027a0d3bba6bf700e92505a288c26ebb31a0672067",
-    "electron/preload.cjs": "a5eafd64b51f48efad08c7c5f969e7d708fceb287934fa535dd739472b43709f",
-    "electron/updater.cjs": "b987fdcb208aa3f559e99617413917f7560f364afe69c2f86694a72cd6aca3e3",
+    "electron/main.cjs": "68824c113c72e31e8c7dd135bd4fc6ab2613b104da05afd54a6c404eb19748d7",
+    "electron/preload.cjs": "e429f1eeb0e3adf8e29abc9dc58a2e1568af182fb18a87d8c5957389a2598d3e",
+    "electron/updater.cjs": "4ee4eef83a34c1cef62009e40d96f2ec43e8875dbd8d5de8f56eb216b959b317",
     "electron/zip.cjs": "1a8c7f9f01b858a52affdd62d4afc6ef366f9b838bc8a0f6a402e470798ec6df",
-    "package.json": "ee557c637ba46a29bed9a9444ae6111fe3c127c57735a4e75945d188bf956e4e",
+    "package.json": "8e15a7667ecdf4679300f3e4fdd762ea18fc06a98a34915301b418d7fa1b3a2e",
     "update-config.json": "90c19d3b5afc40f4750ec7c1a8ccdf1d282ee225989ca7c7cf52776b14140cca"
   },
-  "signature": "phRj9lVqCc4J2c9XLkBO5oDvIuG1pfvc6klXr7OBVPAvMjONaonc1h1LCXjmNOLTOlGSSgJBLfHaqTKISBryCA=="
+  "signature": "llJqMg8bMryxnShgSxCUrKRnv4VcNtLLByNSU/bQom8KlYAkd/t18zv1gizLWZDW+ZQR5XRs9I/8BmZv1uVxBA=="
 }
